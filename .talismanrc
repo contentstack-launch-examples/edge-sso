@@ -1,4 +1,4 @@
 fileignoreconfig:
 - filename: package-lock.json
-  checksum: e7120f1f04130eb116b130ea353e13e89cbf0ea5b0937e7a5d498aedd1fec741
+  checksum: 4c72ed0bdca8eb1ab7f995c6b11b99e047404b6e20b399241b2570962e496e1d
 version: '1.0'
